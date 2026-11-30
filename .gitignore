@@ -21,6 +21,3 @@ override.tf
 override.tf.json
 *_override.tf
 *_override.tf.json
-
-# Lock file : pour un module réutilisable, c'est l'appelant qui le gère
-.terraform.lock.hcl
